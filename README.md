@@ -3,7 +3,7 @@ Security-driven systems work—rooted in an early interest in hacking and how ma
 ### Focus & Active Work
 - **Red team & offensive dev:** Primary focus on red team operations, offensive tooling, and understanding how vulnerabilities and Windows internals behave under the hood.
 - **Implants & C2 (C++):** Core coding focus around C++ implants, C2 mechanics, and surrounding components.
-- **Rust stealer (WIP):** Cloudflare-to-Telegram exfiltration flow in Rust, unfinished and used as a learning build by implementing parts over an initial pseudocode base.
+- **Rust stealer (WIP):** Cloudflare-to-Telegram exfiltration flow in Rust, unfinished and used as a learning build by implementing parts.
 - **Playbooks & vault:** Active Directory playbooks (more mature) and privilege escalation playbooks (less hands-on practice so far), alongside broader private notes.
 
 ### Repositories
