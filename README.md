@@ -13,9 +13,11 @@ Project 2 — Noxy (FFI-focused, shorter)
 
 AdaptixC2 v2 experiment stack: a Go agent plugin with a Rust agent scaffold (noxy_agent), an external Go listener plugin (noxy_listener), and noxygen — a minimal Rust host embedding the Oxigen VM to run .oxi scripts with restricted FFI capabilities (Capability::Ffi), registering native functions and invoking on_update. Dynamic scripting is the goal: scripts call only the FFI operations the host explicitly exposes, with Windows x64 cross-compilation and a MessageBox FFI test. Includes wasm-sandbox-lab for WebAssembly execution/sandbox experiments.
 
-Project 2 — Rust stealer
+Project 3 — Rust stealer
 
 Rust stealer (WIP): Unfinished Cloudflare-to-Telegram exfiltration flow in Rust, built as a learning exercise by implementing its parts incrementally.
+
+Project 5 — Active Directory & Privesc Playbook, need grind HTB machine AD. 
 
 ### Repositories
 - **Public:** [`Nyx`](https://github.com/SynAck-rm-f/Nyx)
